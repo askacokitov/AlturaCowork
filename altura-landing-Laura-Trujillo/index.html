@@ -19,8 +19,8 @@
           colors: {
             brand: {
               DEFAULT: '#94A3B8',
-              hover: '#994622',
-              light: '#F7EAE3',
+              hover: '#FFB347',
+              light: '#FFB347',
             }
           }
         }
@@ -44,7 +44,7 @@
         
         <nav class=" lg:flex-row gap-x-10 text-sm font-sans-serif text-[#94A3B8]">
 
-            <a href="#Inicio" class="flex-row place-items-baseline gap-4 text-brand px-2 font-sans-serif">
+            <a href="#home" class="flex-row place-items-baseline gap-4 text-brand px-2 font-sans-serif">
             Inicio
             </a>
 
@@ -72,13 +72,29 @@
 
     </header>
             
-        </nav>
-    </header>
-    <section id="Inicio">
-         <h1>Espacios que impulsan tu forma de trabajar</h1>
-            <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.</p>
-            <label for="email">Correo electrónico</label>
-            <input type="email" id="email" placeholder="Tu correo electrónico">
+    <section id="home" class="target: self-center text-center py-60 px-40 md:px-12 ">
+
+        <div class="bg-linear-to-t from-[#0F1720] to-[#FFB347]"></div>
+
+         <span class="font-extrabold inline-block text-4xl md:text-4xl  tracking-wider uppercase  mb-6 text-[#FFB347]">
+         Espacios que impulsan
+        </span>
+
+         <span class="font-semibold inline-block text-6xl md:text-4xl tracking-wider uppercase mb-6">
+            tu forma de trabajar
+         </span>
+
+            <div class="flex justify-center  text-lg md:text-sm text-[#94A3B8] gap-4 md:gap-2 mb-6">
+                Escritorios, oficinas y salas listas para que tu equipo se concentre, se
+                <br>
+                 reúna y crezca sin preocuparse por nada más.
+            </div>
+            
+            <label type="email" for="email"></label>
+            <input class="inline-block bg-[#0F1720] tracking-wider uppercase px-6 py-1.5 rounded-full text-[11px] md:text-xxs border" type="email" id="email" placeholder="tucorreo@ejemplo.com">
+            <button class="inline-block bg-brand-light text-[11px] md:text-xs font-bold tracking-wider uppercase px-2.5 py-1.5 rounded-full mb-3 text-black">
+                Reservar visita
+            </button>
     </section>
    
 
@@ -125,7 +141,7 @@
             <p>Suscríbete a nuestro boletín y recibe eventos, promociones y novedades de la comunidad.</p>
             <label for="email-boletin">Correo electrónico</label>
             <input type="email" id="email-boletin" placeholder="Tu correo electrónico">
-            <button>Suscribirme</button>
+            <button class="inline-block bg-brand-light text-brand text-[11px] md:text-xs font-bold tracking-wider uppercase px-3.5 py-1.5 rounded-full mb-6">Suscribirme</button>
         </section>
     </section>
 
