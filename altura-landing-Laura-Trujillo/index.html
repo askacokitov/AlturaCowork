@@ -7,18 +7,18 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            serif: ['Lora', 'serif'],
+            serif: ['Poppins', 'serif'],
             sans: ['Plus Jakarta Sans', 'sans-serif'],
           },
           colors: {
             brand: {
-              DEFAULT: '#B4562D',
+              DEFAULT: '#94A3B8',
               hover: '#994622',
               light: '#F7EAE3',
             }
@@ -29,25 +29,58 @@
   </script>
 </head>
 </head>
-<body>
-    <header>
-        <nav>
-            <span>Altura Cowork</span>
-            <ul>
-                <li>Inicio</li>
-                <li>Nosotros</li>
-                <li>Espacios</li>
-                <li>Preguntas</li>
-                <li>Opiniones</li>
-                <li>Precios</li>
-            </ul>
+<body class="bg-[#0F1720] font-sans text-stone-100 antialiased p-4 md:p-8#"">
+
+    <header class="bg-[#0F1720] px-6 md:px-12 py-5 flex items-center justify-between border-b border-stone-100">
+        
+        <span class="font-serif font-bold text-xl tracking-tight text-stone-100">
+            Altura
+
+            <span class="left-7 font-sans-serif text-sm text-[#FFB347]">
+            Cowork
+            </span>
+        </span>
+        
+        
+        <nav class=" lg:flex-row gap-x-10 text-sm font-sans-serif text-[#94A3B8]">
+
+            <a href="#Inicio" class="flex-row place-items-baseline gap-4 text-brand px-2 font-sans-serif">
+            Inicio
+            </a>
+
+            <a href="#Nosotros" class="flex-row place-items-baseline gap-4 text-brand px-2 font-sans-serif">
+            Nosotros
+            </a>
+
+            <a href="#Espacios" class="flex-row place-items-baseline gap-4 text-brand px-2 font-sans-serif">
+            Espacios
+            </a>
+
+            <a href="#Preguntas" class="flex-row place-items-baseline gap-4 text-brand px-2 font-sans-serif">
+            Preguntas
+            </a>
+
+            <a href="#Opiniones" class="flex-row place-items-baseline gap-4 text-brand px-2 font-sans-serif">
+            Opiniones
+            </a>
+
+            <a href="#Precios" class="flex-row justify-items-center gap-4 text-brand px-2 font-sans-serif">
+            Precios
+            </a>
+
+        </nav>
+
+    </header>
+            
         </nav>
     </header>
-
-    <h1>Espacios que impulsan tu forma de trabajar</h1>
-    <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.</p>
-    <label for="email">Correo electrónico</label>
-    <input type="email" id="email" placeholder="Tu correo electrónico">
+    <section id="Inicio">
+         <h1>Espacios que impulsan tu forma de trabajar</h1>
+            <p>Escritorios, oficinas y salas listas para que tu equipo se concentre, se reúna y crezca sin preocuparse por nada más.</p>
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" placeholder="Tu correo electrónico">
+    </section>
+   
 
     <section id="Nosotros">
         <h2>Un lugar pensado para concentrarte y conectar</h2>
