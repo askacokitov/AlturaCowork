@@ -89,9 +89,9 @@ Necesitas [Node.js](https://nodejs.org/) instalado.
 - La foto de la sección "Nosotros" debe guardarse en `img/nosotros.jpg`. Si no existe, se muestra una tarjeta de color.
 - Si cambias clases de Tailwind en el HTML, vuelve a compilar para actualizar `dist.css`.
 
-##Ver en Vivo
+## Ver en Vivo
 
-Visita el sitio ahora mismo: [Ver en vivo](file:///C:/Users/Aska/OneDrive/Desktop/DesarrolloRiwi/AlturaCowork/altura-landing-Laura-Trujillo/index.html)
+Visita el sitio ahora mismo: [Ver en vivo](https://askacokitov.github.io/AlturaCowork/)
 
 ## Autora
 
